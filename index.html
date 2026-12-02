@@ -11,7 +11,7 @@
   <meta property="og:title" content="Anja Delzell's Website">
   <meta property="og:type" content="">
   <meta property="og:type" content=""> -->
-  
+
   <title>Anja's Website</title>
 </head>
 
@@ -19,31 +19,56 @@
   <a class="skip-link" href="#main-content">
     Skip to main content
   </a>
-  <main id="main-content">
-    <header>
-      <h1>Anja Delzell's Website</h1>
-      <!-- <link href="css/recommended-reading.css" rel="stylesheet"> -->
-    </header>
-    <nav aria-label="HomepageNav">
-      <h2>Homepage Navigation</h2>
-      <ul>
-        <li class="no-bullet"><span aria-hidden="true" class="material-icons">menu_book</span><a href="#about-me">About
-            Me
-            Paragraph</a> </li>
-        <li class="no-bullet"><span aria-hidden="true" class="material-icons">menu_book</span><a href="#poem">Poem</a>
-        </li>
-        <!-- <li class="no-bullet"><span aria-hidden="true" class="material-icons">menu_book</span><a
+
+  <header>
+    <h1>Anja Delzell's Website</h1>
+    <!-- <link href="css/recommended-reading.css" rel="stylesheet"> -->
+  </header>
+  <nav class="main-navigation" aria-label="Other Pages navigation" id="links">
+    <h2>Other Pages</h2>
+    <ul class="no-bullet">
+      <li><a href="wikepidia-page.html">
+          My semantics practice page: Studio Ghibli Wikipedia Page
+        </a></li>
+      <li><a href="recommended-reading.html">
+          My tables, forms browsing and Screen Reading Assignment: Recommended Reading List
+        </a></li>
+      <li><a href="poems.html">
+          My Accessible CSS Layout Assignment: My Poems Page
+        </a></li>
+      <!-- <li><a href="https://www.clastone.org/">
+          My Friend's Website
+        </a></li>
+      <li><a href="https://www.linkedin.com/in/anjadelzell/">
+          LinkedIn Profile
+        </a></li> -->
+      <li><a href="Accessibility-first-webpage/a-index.html">
+          My accessibility-first webpage: Accessibility-first-webpage
+        </a></li>
+    </ul>
+  </nav>
+  <nav aria-label="HomepageNav">
+    <h2>Homepage Navigation</h2>
+    <ul>
+      <li class="no-bullet"><a href="#about-me"><span aria-hidden="true" class="material-icons">menu_book</span>About
+          Me
+          Paragraph</a> </li>
+      <li class="no-bullet"><a href="#poem"><span aria-hidden="true" class="material-icons">menu_book</span>Poem</a>
+      </li>
+      <!-- <li class="no-bullet"><span aria-hidden="true" class="material-icons">menu_book</span><a
             href="#personal-photo">A
             photo of me</a> </li> -->
-        <li class="no-bullet"><span aria-hidden="true" class="material-icons">menu_book</span><a href="#links">Links To
-            Other Pages</a> </li>
-            
-      </ul>
+      <!-- <li class="no-bullet"><a href="#links"><span aria-hidden="true" class="material-icons">menu_book</span>Links To
+          Other Pages</a> </li> -->
 
-    </nav>
-    <section id="about-me">
-      <h2>About Me</h2>
-      <div class="about-grid">
+    </ul>
+
+  </nav>
+
+  <main id="main-content">
+    <div class="about-me" id="about-me">
+      <article id="about-grid-text" class="about">
+        <h2>About Me</h2>
         <p>My name is Anja Delzell. I am a CS and Pre law student at the
           University of Colorado Boulder. I enjoy poetry, reading, yoga,
           rock climbing and spending time with my family and my awesome roomates. I also love to ski
@@ -52,46 +77,24 @@
           schools
           I practice with my band, and I spend lots of time with my roomates and family.
         </p>
-
+      </article>
+      <article id="about-grid-img" class="about">
         <img src="images/anja-image.png" alt="Photo of Anja Delzell" class="profile-photo">
+      </article>
+      </section>
+      <section id="poem">
+        <h2>Poem</h2>
+        <p>Here is a short poem:</p>
+        <p> Magic: <br>
+          You don't believe in magic,<br>
+          But don't deny,<br>
+          A world flows through us, <br>
+          Keeping us alive. <br>
+          And that miracle we call life,<br>
+          That is magic. <br>
+        </p>
+      </section>
 
-      </div>
-    </section>
-    <section id="poem">
-      <h2>Poem</h2>
-      <p>Here is a short poem:</p>
-      <p> Magic: <br>
-        You don't believe in magic,<br>
-        But don't deny,<br>
-        A world flows through us, <br>
-        Keeping us alive. <br>
-        And that miracle we call life,<br>
-        That is magic. <br>
-      </p>
-    </section>
-    <nav aria-label="Other Pages navigation" id="links">
-      <h2>Other Pages</h2>
-      <ul class="no-bullet">
-        <li><a href="wikepidia-page.html">
-            My semantics practice page: Studio Ghibli Wikipedia Page
-          </a></li>
-        <li><a href="recommended-reading.html">
-            My tables, forms browsing and Screen Reading Assignment: Recommended Reading List
-          </a></li>
-        <li><a href="poems.html">
-            My Accessible CSS Layout Assignment: My Poems Page
-          </a></li>
-        <li><a href="https://www.clastone.org/">
-            My Friend's Website
-          </a></li>
-        <li><a href="https://www.linkedin.com/in/anjadelzell/">
-            LinkedIn Profile
-          </a></li>
-            <li><a href="Accessibility-first-webpage/a-index.html">
-            My accessibility-first webpage: Accessibility-first-webpage
-          </a></li>
-      </ul>
-    </nav>
   </main>
 
   <!-- <button>Click Me</button> -->

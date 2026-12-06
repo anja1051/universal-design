@@ -341,11 +341,7 @@ tbody th {
     color: rgb(6, 71, 47);
     /* background-color: rgb(24, 63, 70); */
 }
-@media (max-width: 550px) {
-    /* .table-container {
-    max-width: 95%;
-    min-width: 0;
-} */
+/* @media (max-width: 550px) {
 
     table {
         width: 40ch;
@@ -354,10 +350,6 @@ tbody th {
 
 }
 @media (max-width: 500px) {
-    /* .table-container {
-    max-width: 95%;
-    min-width: 0;
-} */
 
     table {
         width: 30ch;
@@ -366,31 +358,35 @@ tbody th {
 
 }
 @media (max-width: 450px) {
-    /* .table-container {
-    max-width: 95%;
-    min-width: 0;
-} */
 
     table {
         width: 25ch;
         max-width: 95%;
     }
 
+} */
+@media (max-width: 550px) {
+    table {
+        width: 95%;
+        font-size: 0.9rem;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        border-width: 2px;
+        overflow-wrap: anywhere;
+    }
 }
 
-
-@media (max-width: 400px) {
-    /* .table-container {
-    max-width: 95%;
-    min-width: 0;
-} */
+/* @media (max-width: 400px) {
 
     table {
         width: 20ch;
         max-width: 95%;
     }
 
-}
+} */
 
 
 @media (min-width: 650px) {

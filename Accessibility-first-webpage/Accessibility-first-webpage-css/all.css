@@ -378,21 +378,7 @@ tbody th {
         overflow-wrap: anywhere;
     }
 } */
-@media (max-width: 550px) {
-    table {
-        width: 100%;
-        max-width: 100%;
-        table-layout: fixed;
-        font-size: 0.9rem;
-    }
 
-    th,
-    td {
-        padding: 6px;
-        border-width: 2px;
-        overflow-wrap: anywhere;
-    }
-}
 /* @media (max-width: 400px) {
 
     table {
@@ -480,5 +466,21 @@ tbody th {
 @media (min-width: 1300px) {
     .principles-grid {
         grid-template-columns: repeat(7, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    table {
+        width: 100%;
+        max-width: 100%;
+        table-layout: fixed;
+        font-size: 0.9rem;
+    }
+
+    th,
+    td {
+        padding: 6px;
+        border-width: 2px;
+        overflow-wrap: anywhere;
     }
 }

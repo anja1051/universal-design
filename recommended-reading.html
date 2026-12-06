@@ -348,7 +348,7 @@
                     <legend>Give us your information</legend>
                     <label for="username">
                         What is your username?
-                        <input type="text" id="username" autocomplete="user-name" required>
+                        <input type="text" id="username" required>
                     </label>
                     <label for="email">
                         What is your email?
@@ -358,7 +358,7 @@
                         What is your password?
                         <input type="password" id="password" autocomplete="current-password"
                             aria-describedby="password-requirements" required maxlength="20" minlength="8"
-                            pattern="(?=.\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[a#$%^&+!=]).*" required>
+                            pattern="(?=.*\d)(?=.*[a-z])(?=.*[A-Z])(?=.*[a#$%^&+!=]).*">
                     </label>
                     <p class="password_information" id="password-requirements">
                         Password must contain at least one digit, one lowercase letter, one
@@ -367,15 +367,15 @@
 
                     <label for="book">
                         What is your favorite book?
-                        <input type="text" id="book" autocomplete="book-title">
+                        <input type="text" id="book">
                     </label>
                     <label for="age">
                         What is your age?
-                        <input type="number" id="age" autocomplete="age" min="0" max="120">
+                        <input type="number" id="age" min="0" max="120">
                     </label>
                     <label for="phone">
                         What is your phone number?
-                        <input type="tel" id="phone" autocomplete="phone" minlength="7">
+                        <input type="tel" id="phone" minlength="7">
                     </label>
                     <input type="submit" value="Submit">
                 </fieldset>

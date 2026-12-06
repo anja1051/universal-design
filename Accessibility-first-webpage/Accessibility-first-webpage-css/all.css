@@ -365,7 +365,7 @@ tbody th {
     }
 
 } */
-@media (max-width: 550px) {
+/* @media (max-width: 550px) {
     table {
         width: 95%;
         font-size: 0.9rem;
@@ -377,8 +377,22 @@ tbody th {
         border-width: 2px;
         overflow-wrap: anywhere;
     }
-}
+} */
+@media (max-width: 550px) {
+    table {
+        width: 100%;
+        max-width: 100%;
+        table-layout: fixed;
+        font-size: 0.9rem;
+    }
 
+    th,
+    td {
+        padding: 6px;
+        border-width: 2px;
+        overflow-wrap: anywhere;
+    }
+}
 /* @media (max-width: 400px) {
 
     table {

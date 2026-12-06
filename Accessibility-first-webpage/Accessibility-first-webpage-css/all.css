@@ -4,16 +4,16 @@
 
 /* Screen Reader info */
 .sr-only {
-            border: 0;
-            clip: rect(0, 0, 0, 0);
-            height: 1px;
-            margin: -1px;
-            overflow: hidden;
-            padding: 0;
-            position: absolute;
-            white-space: nowrap;
-            width: 1px;
-        }
+    border: 0;
+    clip: rect(0, 0, 0, 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
 
 /* Page Fonts */
 body {
@@ -21,7 +21,7 @@ body {
     font-family: 'Poppins', sans-serif;
 }
 
- /* My modified font sizes  */
+/* My modified font sizes  */
 h1,
 h2,
 h3,
@@ -51,7 +51,7 @@ p {
 }
 
 /* Nav Bar Items  */
-nav ul{
+nav ul {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -77,6 +77,7 @@ nav ul{
     /* color: black; */
     font-weight: bold;
 }
+
 .main-navigation a:active {
     background-color: rgb(103, 169, 186);
     border: 4px solid black;
@@ -90,7 +91,7 @@ header {
     text-align: center;
     padding: 20px;
     /* color: white; */
-    background-color:  rgb(109, 160, 174);
+    background-color: rgb(109, 160, 174);
     margin-bottom: 20px;
 }
 
@@ -105,6 +106,7 @@ footer {
     padding-left: 0;
     margin-left: 0;
 }
+
 /* Skip link */
 
 /* skip link styles */
@@ -125,7 +127,7 @@ footer {
 
 .skip-link {
     transition: transform 0.3s;
-   
+
 }
 
 
@@ -226,6 +228,7 @@ main section p {
     margin-bottom: 10px;
     line-height: 1.5;
 }
+
 #bullet {
     display: block;
     list-style-type: disc;
@@ -263,7 +266,7 @@ table {
     max-width: 1000px;
     margin: 20px auto;
     border-collapse: collapse;
-    background-color:rgb(103, 169, 186);
+    background-color: rgb(103, 169, 186);
     text-align: left;
     line-height: 1.5;
     font-size: 1.1rem;
@@ -280,6 +283,7 @@ td {
     padding: 12px;
     vertical-align: top;
 }
+
 /* 
 thead {
     background-color: rgb(119, 172, 159);
@@ -299,7 +303,7 @@ tbody th {
     background-color: rgb(109, 160, 174);
     /* border: 2px solid black; */
     padding: 20px;
-  
+
     margin: 20px auto;
 }
 
@@ -327,14 +331,41 @@ tbody th {
     color: black;
     padding: 5px;
 }
+
 .page-navigation a:hover {
     font-weight: bold;
 }
+
 .page-navigation a:active {
     font-weight: bold;
     color: rgb(6, 71, 47);
     /* background-color: rgb(24, 63, 70); */
 }
+@media (max-width: 500px) {
+    /* .table-container {
+    max-width: 95%;
+    min-width: 0;
+} */
+
+    table {
+        width: 30ch;
+        max-width: 95%;
+    }
+
+}
+@media (max-width: 550px) {
+    /* .table-container {
+    max-width: 95%;
+    min-width: 0;
+} */
+
+    table {
+        width: 40ch;
+        max-width: 95%;
+    }
+
+}
+
 @media (min-width: 650px) {
 
     main section p {
@@ -353,9 +384,10 @@ tbody th {
         grid-template-columns: repeat(2, 1fr);
     }
 }
+
 @media (min-width: 900px) {
 
-    .page-navigation ul{
+    .page-navigation ul {
         flex-direction: row;
         justify-content: center;
     }

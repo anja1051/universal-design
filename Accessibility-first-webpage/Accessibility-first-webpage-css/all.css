@@ -341,26 +341,14 @@ tbody th {
     color: rgb(6, 71, 47);
     /* background-color: rgb(24, 63, 70); */
 }
-@media (max-width: 400px) {
+@media (max-width: 550px) {
     /* .table-container {
     max-width: 95%;
     min-width: 0;
 } */
 
     table {
-        width: 20ch;
-        max-width: 95%;
-    }
-
-}
-@media (max-width: 450px) {
-    /* .table-container {
-    max-width: 95%;
-    min-width: 0;
-} */
-
-    table {
-        width: 25ch;
+        width: 40ch;
         max-width: 95%;
     }
 
@@ -377,18 +365,33 @@ tbody th {
     }
 
 }
-@media (max-width: 550px) {
+@media (max-width: 450px) {
     /* .table-container {
     max-width: 95%;
     min-width: 0;
 } */
 
     table {
-        width: 40ch;
+        width: 25ch;
         max-width: 95%;
     }
 
 }
+
+
+@media (max-width: 400px) {
+    /* .table-container {
+    max-width: 95%;
+    min-width: 0;
+} */
+
+    table {
+        width: 20ch;
+        max-width: 95%;
+    }
+
+}
+
 
 @media (min-width: 650px) {
 
